@@ -1,0 +1,31 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Additional styles for better visual hierarchy */
+.page-title {
+  margin: 0;
+}
+
+.filters-section {
+  margin-bottom: 24px;
+}
+
+/* Button hover effects */
+.save-button:active {
+  transform: translateY(1px);
+}
+
+/* Input focus states */
+.date-range:focus-within,
+.search-box:focus-within {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease;
+} 
